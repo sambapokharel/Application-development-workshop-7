@@ -1,0 +1,16 @@
+﻿@page "/profile"
+
+@code {
+    string photoPath = "https://cdn.prod.website-files.com/68a3050860dd863f875cffa9/690e760a21d30e52fc18308f_68c040ad7784bd9bd7dbdf65_AdobeStock_163752905.webp";
+    string studentName = "Dipisha";
+    string courseName = ".NET MAUI Hybrid Training";
+    string batchYear = "2025";
+}
+
+<h2>Student Profile</h2>
+
+<img src="@photoPath" alt="Student Photo" style="width:200px; border-radius:10px; margin-bottom:15px;" />
+
+<p><strong>Name:</strong> @studentName</p>
+<p><strong>Course:</strong> @courseName</p>
+<p><strong>Batch Year:</strong> @batchYear</p>
